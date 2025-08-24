@@ -1,0 +1,14 @@
+
+langchain
+langchain-core
+langchain-openai
+langchain-community
+wikipedia
+python-dotenv
+pydantic
+duckduckgo-search
+streamlit
+opencv-python
+gTTS
+playsound
+SpeechRecognition
